@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | LAXMI PALACE Residency</title>
+    <meta
+      name="description"
+      content="Send an enquiry to LAXMI PALACE – Residency. Sample address, email, and phone are shown, with a map of the Kollur Mookambika Temple area."
+    />
+    <link rel="icon" href="assets/images/logo4.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="contact">
+    <header class="site-header is-solid" id="siteHeader">
+      <div class="header-bar">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/images/logo4.png"
+            alt="LAXMI PALACE gold crown logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">LAXMI PALACE</span>
+            <span class="brand-sub">RESIDENCY</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <ul>
+            <li>
+              <a href="index.html"><span>Home</span></a>
+            </li>
+            <li>
+              <a href="rooms.html"><span>Rooms &amp; Suites</span></a>
+            </li>
+            <li>
+              <a href="about.html"><span>About Us</span></a>
+            </li>
+            <li>
+              <a href="gallery.html"><span>Gallery</span></a>
+            </li>
+            <li>
+              <a href="contact.html"><span>Contact Us</span></a>
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-gold header-book" href="online-booking.html"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <header
+        class="page-hero"
+        style="
+          background-image: url(&quot;assets/images/general/header-contact.jpg&quot;);
+        "
+      >
+        <div class="container">
+          <h1>Contact Us</h1>
+          <p class="breadcrumb"><a href="index.html">Home</a> / Contact Us</p>
+        </div>
+      </header>
+
+      <section class="section" id="enquiry">
+        <div class="container contact-grid">
+          <form class="contact-form" data-contact novalidate>
+            <h2 class="section-title">Send an enquiry</h2>
+            <p class="note" data-enquiry hidden>
+              Your room and dates have been added to the message. Submitting
+              this form does not create a reservation.
+            </p>
+            <div class="form-success" tabindex="-1">
+              Thank you. Your message passed the checks on this page. Nothing
+              was sent to a server, and no room has been reserved.
+            </div>
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+            <p class="field-error" data-error-for="name"></p>
+            <label for="email">Email Address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+            <p class="field-error" data-error-for="email"></p>
+            <label for="phone">Phone Number</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              required
+            />
+            <p class="field-error" data-error-for="phone"></p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <p class="field-error" data-error-for="message"></p>
+            <button class="btn btn-gold contact-submit" type="submit">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Submit
+            </button>
+          </form>
+          <aside class="contact-panel">
+            <h2 class="section-title">Reach the residency</h2>
+            <div class="contact-card">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div>
+                <h3>Address</h3>
+                <p>
+                  Near Kollur Mookambika Temple,<br />Kollur, Byndoor Taluk,<br />Udupi
+                  District, Karnataka 576220
+                </p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div>
+                <h3>Email</h3>
+                <p>
+                  <a href="mailto:hello@laxmipalace.example"
+                    >hello@laxmipalace.example</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+918200000000">+91 82000 00000</a></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="map-section" aria-label="Map">
+        <div class="map-wrap">
+          <iframe
+            title="Map of the Kollur Mookambika Temple area"
+            src="https://maps.google.com/maps?q=Kollur%20Mookambika%20Temple%2C%20Karnataka&z=14&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <p class="map-caption note">
+          The map marks Kollur Mookambika Temple as a placeholder until the
+          residency’s own address is confirmed.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo4.png" alt="" />
+            <div>
+              <h2 class="brand-name">LAXMI PALACE</h2>
+              <span class="brand-sub">RESIDENCY</span>
+            </div>
+          </div>
+          <p>
+            Comfortable short stays for travellers visiting Kollur Mookambika
+            Temple.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h3>Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#amenities">Local Amenities</a></li>
+            <li><a href="index.html#attractions">Nearby Attractions</a></li>
+            <li><a href="index.html#facilities">Main Facilities</a></li>
+            <li><a href="rooms.html">Room Categories</a></li>
+            <li><a href="about.html#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span
+                >Near Kollur Mookambika Temple, Kollur, Udupi District,
+                Karnataka 576220. Sample address.</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><a href="mailto:hello@laxmipalace.example"
+                >hello@laxmipalace.example</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+918200000000">+91 82000 00000</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © 2026 LAXMI PALACE – Residency | Designed By: Astraz Software
+          Solutions.
+        </p>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </nav>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="js/main.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </body>
+</html>

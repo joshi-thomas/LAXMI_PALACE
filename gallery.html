@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | LAXMI PALACE Residency</title>
+    <meta
+      name="description"
+      content="Browse rooms, interiors, facilities, the grounds, and nearby Kollur attractions in the LAXMI PALACE gallery."
+    />
+    <link rel="icon" href="assets/images/logo4.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="gallery">
+    <header class="site-header is-solid" id="siteHeader">
+      <div class="header-bar">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/images/logo4.png"
+            alt="LAXMI PALACE gold crown logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">LAXMI PALACE</span>
+            <span class="brand-sub">RESIDENCY</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <ul>
+            <li>
+              <a href="index.html"><span>Home</span></a>
+            </li>
+            <li>
+              <a href="rooms.html"><span>Rooms &amp; Suites</span></a>
+            </li>
+            <li>
+              <a href="about.html"><span>About Us</span></a>
+            </li>
+            <li>
+              <a href="gallery.html"><span>Gallery</span></a>
+            </li>
+            <li>
+              <a href="contact.html"><span>Contact Us</span></a>
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-gold header-book" href="online-booking.html"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <header
+        class="page-hero"
+        style="
+          background-image: url(&quot;assets/images/general/header-gallery.jpg&quot;);
+        "
+      >
+        <div class="container">
+          <h1>Our Gallery</h1>
+          <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Look around</p>
+            <h2 class="section-title">Rooms, light, and the road to Kollur</h2>
+            <p class="lede">
+              Photographs are illustrative. Filter by subject, then open any
+              image for a closer look.
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Gallery filters">
+            <button
+              class="filter-btn is-active"
+              type="button"
+              data-filter="all"
+            >
+              All
+            </button>
+            <button class="filter-btn" type="button" data-filter="rooms">
+              Rooms
+            </button>
+            <button class="filter-btn" type="button" data-filter="interiors">
+              Interiors
+            </button>
+            <button class="filter-btn" type="button" data-filter="facilities">
+              Facilities
+            </button>
+            <button class="filter-btn" type="button" data-filter="exterior">
+              Exterior
+            </button>
+            <button class="filter-btn" type="button" data-filter="nearby">
+              Nearby Attractions
+            </button>
+          </div>
+          <div class="gallery-bento">
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="rooms"
+              data-full="assets/images/gallery/room-1.jpg"
+              data-title="Morning bedroom"
+              data-alt="Bright bedroom with a large window"
+            >
+              <img
+                src="assets/images/gallery/room-1.jpg"
+                alt="Bright bedroom with a large window"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Rooms</small><strong>Morning bedroom</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="interiors"
+              data-full="assets/images/gallery/interior-1.jpg"
+              data-title="Quiet lounge"
+              data-alt="Neutral lounge with a sofa and wooden table"
+            >
+              <img
+                src="assets/images/gallery/interior-1.jpg"
+                alt="Neutral lounge with a sofa and wooden table"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Interiors</small><strong>Quiet lounge</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="facilities"
+              data-full="assets/images/gallery/facility-1.jpg"
+              data-title="Pool terrace"
+              data-alt="Swimming pool beside loungers"
+            >
+              <img
+                src="assets/images/gallery/facility-1.jpg"
+                alt="Swimming pool beside loungers"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Facilities</small><strong>Pool terrace</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="rooms"
+              data-full="assets/images/gallery/room-2.jpg"
+              data-title="Soft lighting"
+              data-alt="Hotel bed styled with cushions"
+            >
+              <img
+                src="assets/images/gallery/room-2.jpg"
+                alt="Hotel bed styled with cushions"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Rooms</small><strong>Soft lighting</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="exterior"
+              data-full="assets/images/gallery/exterior-1.jpg"
+              data-title="Arrival court"
+              data-alt="Hotel courtyard with palms"
+            >
+              <img
+                src="assets/images/gallery/exterior-1.jpg"
+                alt="Hotel courtyard with palms"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Exterior</small><strong>Arrival court</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="interiors"
+              data-full="assets/images/gallery/interior-2.jpg"
+              data-title="Sitting room"
+              data-alt="Styled sitting room with chairs"
+            >
+              <img
+                src="assets/images/gallery/interior-2.jpg"
+                alt="Styled sitting room with chairs"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Interiors</small><strong>Sitting room</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="facilities"
+              data-full="assets/images/gallery/facility-2.jpg"
+              data-title="Dining room"
+              data-alt="Restaurant tables set for guests"
+            >
+              <img
+                src="assets/images/gallery/facility-2.jpg"
+                alt="Restaurant tables set for guests"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Facilities</small><strong>Dining room</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="rooms"
+              data-full="assets/images/gallery/room-3.jpg"
+              data-title="Restful suite"
+              data-alt="Suite-style bed with a bench at the foot"
+            >
+              <img
+                src="assets/images/gallery/room-3.jpg"
+                alt="Suite-style bed with a bench at the foot"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Rooms</small><strong>Restful suite</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="nearby"
+              data-full="assets/images/attractions/falls.jpg"
+              data-title="Belkal Theertha"
+              data-alt="Waterfall in a green gorge"
+            >
+              <img
+                src="assets/images/attractions/falls.jpg"
+                alt="Waterfall in a green gorge"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Nearby</small><strong>Belkal Theertha</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="exterior"
+              data-full="assets/images/gallery/exterior-2.jpg"
+              data-title="Evening facade"
+              data-alt="Hotel exterior lit at dusk"
+            >
+              <img
+                src="assets/images/gallery/exterior-2.jpg"
+                alt="Hotel exterior lit at dusk"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Exterior</small><strong>Evening facade</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="interiors"
+              data-full="assets/images/gallery/interior-3.jpg"
+              data-title="Living space"
+              data-alt="Open living area with warm materials"
+            >
+              <img
+                src="assets/images/gallery/interior-3.jpg"
+                alt="Open living area with warm materials"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Interiors</small><strong>Living space</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="nearby"
+              data-full="assets/images/attractions/river.jpg"
+              data-title="Souparnika"
+              data-alt="Forest stream over rocks"
+            >
+              <img
+                src="assets/images/attractions/river.jpg"
+                alt="Forest stream over rocks"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Nearby</small><strong>Souparnika</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="rooms"
+              data-full="assets/images/gallery/room-4.jpg"
+              data-title="Evening room"
+              data-alt="Bedroom with warm evening light"
+            >
+              <img
+                src="assets/images/gallery/room-4.jpg"
+                alt="Bedroom with warm evening light"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Rooms</small><strong>Evening room</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="nearby"
+              data-full="assets/images/attractions/cave.jpg"
+              data-title="Garuda Guhe"
+              data-alt="Sunlit opening inside a cave"
+            >
+              <img
+                src="assets/images/attractions/cave.jpg"
+                alt="Sunlit opening inside a cave"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Nearby</small><strong>Garuda Guhe</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="interiors"
+              data-full="assets/images/gallery/interior-4.jpg"
+              data-title="Warm interior"
+              data-alt="Interior with timber and soft seating"
+            >
+              <img
+                src="assets/images/gallery/interior-4.jpg"
+                alt="Interior with timber and soft seating"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span
+                  ><small>Interiors</small><strong>Warm interior</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="exterior"
+              data-full="assets/images/gallery/exterior-3.jpg"
+              data-title="Grounds"
+              data-alt="Hotel grounds and walkway"
+            >
+              <img
+                src="assets/images/gallery/exterior-3.jpg"
+                alt="Hotel grounds and walkway"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Exterior</small><strong>Grounds</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            <button
+              class="gallery-card"
+              type="button"
+              data-category="nearby"
+              data-full="assets/images/attractions/kudajadri.jpg"
+              data-title="Kudajadri"
+              data-alt="Green ridges under a cloudy sky"
+            >
+              <img
+                src="assets/images/attractions/kudajadri.jpg"
+                alt="Green ridges under a cloudy sky"
+                loading="lazy"
+              />
+              <span class="cap"
+                ><span><small>Nearby</small><strong>Kudajadri</strong></span
+                ><i class="fa-solid fa-expand"></i
+              ></span>
+            </button>
+            
+            
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      class="lightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Expanded photograph"
+    >
+      <button class="lb-btn lb-close" type="button" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous image">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="lb-btn lb-next" type="button" aria-label="Next image">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <figure>
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo4.png" alt="" />
+            <div>
+              <h2 class="brand-name">LAXMI PALACE</h2>
+              <span class="brand-sub">RESIDENCY</span>
+            </div>
+          </div>
+          <p>
+            Comfortable short stays for travellers visiting Kollur Mookambika
+            Temple.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h3>Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#amenities">Local Amenities</a></li>
+            <li><a href="index.html#attractions">Nearby Attractions</a></li>
+            <li><a href="index.html#facilities">Main Facilities</a></li>
+            <li><a href="rooms.html">Room Categories</a></li>
+            <li><a href="about.html#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span
+                >Near Kollur Mookambika Temple, Kollur, Udupi District,
+                Karnataka 576220. Sample address.</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><a href="mailto:hello@laxmipalace.example"
+                >hello@laxmipalace.example</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+918200000000">+91 82000 00000</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © 2026 LAXMI PALACE – Residency | Designed By: Astraz Software
+          Solutions.
+        </p>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </nav>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+  </body>
+</html>

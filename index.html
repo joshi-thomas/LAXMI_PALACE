@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      LAXMI PALACE Residency | Comfort near Kollur Mookambika Temple
+    </title>
+    <meta
+      name="description"
+      content="LAXMI PALACE – Residency offers comfortable AC and Non-AC rooms for short stays near Kollur Mookambika Temple. Explore rooms, sample availability, and send an enquiry."
+    />
+    <link rel="icon" href="assets/images/logo4.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <!-- ------font--- -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body data-page="home">
+    <header class="site-header" id="siteHeader" data-header="overlay">
+      <div class="header-bar">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/images/logo4.png"
+            alt="LAXMI PALACE gold crown logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">LAXMI PALACE</span>
+            <span class="brand-sub">RESIDENCY</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <ul>
+            <li>
+              <a href="index.html" data-nav="home" aria-current="page"
+                ><i class="fa-solid fa-house"></i><span>Home</span></a
+              >
+            </li>
+            <li>
+              <a href="rooms.html" data-nav="rooms"
+                ><i class="fa-solid fa-bed"></i
+                ><span>Rooms &amp; Suites</span></a
+              >
+            </li>
+            <li>
+              <a href="about.html" data-nav="about"
+                ><i class="fa-solid fa-circle-info"></i><span>About Us</span></a
+              >
+            </li>
+            <li>
+              <a href="gallery.html" data-nav="gallery"
+                ><i class="fa-solid fa-images"></i><span>Gallery</span></a
+              >
+            </li>
+            <li>
+              <a href="contact.html" data-nav="contact"
+                ><i class="fa-solid fa-envelope"></i><span>Contact Us</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-gold header-book" href="online-booking.html"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Welcome">
+        <div class="hero-slides">
+          <div
+            class="hero-slide is-active"
+            style="
+              background-image: url(&quot;assets/images/hero/hero-1.jpg&quot;);
+            "
+            role="img"
+            aria-label="Resort pool and timber lodge at dusk"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/images/hero/hero-2.jpg&quot;);
+            "
+            role="img"
+            aria-label="Calm hotel bedroom with white linens"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/images/hero/hero-3.jpg&quot;);
+            "
+            role="img"
+            aria-label="Palm-lined swimming pool"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/images/hero/hero-4.jpg&quot;);
+            "
+            role="img"
+            aria-label="Warm hotel lobby seating"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url(&quot;assets/images/hero/hero-5.jpg&quot;);
+            "
+            role="img"
+            aria-label="Open-air resort terrace"
+          ></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <p class="hero-kicker">Welcome to Laxmi Palace</p>
+          <h1>Experience Comfort, Peace &amp; <span>Hospitality</span></h1>
+          <p class="hero-copy">
+            Settle into a quiet residency prepared for pilgrims and travellers
+            visiting Kollur. Comfortable rooms, a courteous welcome, and an easy
+            base near Mookambika Temple.
+          </p>
+          <form class="avail-form" id="availability" data-avail>
+            <div class="avail-grid">
+              <div class="field">
+                <label for="roomToggleHero"
+                  ><i class="fa-solid fa-bed" aria-hidden="true"></i>Room
+                  Type</label
+                >
+                <button
+                  id="roomToggleHero"
+                  class="field-control is-empty"
+                  type="button"
+                  data-room-toggle
+                  aria-expanded="false"
+                  aria-haspopup="listbox"
+                >
+                  <span data-room-label>Select room type</span>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div
+                  class="dropdown-menu"
+                  data-room-menu
+                  hidden
+                  role="listbox"
+                ></div>
+              </div>
+              <div class="field">
+                <label for="checkinToggleHero"
+                  ><i class="fa-solid fa-calendar-days" aria-hidden="true"></i
+                  >Check-In Date</label
+                >
+                <button
+                  id="checkinToggleHero"
+                  class="field-control is-empty"
+                  type="button"
+                  data-checkin-toggle
+                  aria-expanded="false"
+                >
+                  <span data-checkin-label>Select date</span>
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                </button>
+                <div class="calendar" data-calendar="checkin" hidden></div>
+              </div>
+              <div class="field field-checkout">
+                <label for="checkoutToggleHero"
+                  ><i class="fa-solid fa-calendar-days" aria-hidden="true"></i
+                  >Check-Out Date</label
+                >
+                <button
+                  id="checkoutToggleHero"
+                  class="field-control is-empty"
+                  type="button"
+                  data-checkout-toggle
+                  aria-expanded="false"
+                >
+                  <span data-checkout-label>Select date</span>
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                </button>
+                <div class="calendar" data-calendar="checkout" hidden></div>
+              </div>
+              <button class="btn btn-gold avail-search" type="submit">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i
+                >Search
+              </button>
+            </div>
+            <p class="form-alert" data-alert role="alert"></p>
+            <div class="avail-result" data-result></div>
+          </form>
+        </div>
+        <div class="hero-dots" aria-label="Hero slides"></div>
+      </section>
+
+      <section class="section" id="about-preview">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow">About our residency</p>
+            <h2 class="section-title">
+              A calm place to stay after the temple bells
+            </h2>
+            <p>
+              LAXMI PALACE RESIDENCY offers a comfortable and peaceful stay for
+              families, pilgrims, and travellers visiting Kollur Mookambika
+              Temple. With AC and Non-AC rooms, attached bathrooms, and
+              essential amenities, we ensure a relaxing experience with warm
+              hospitality.
+            </p>
+            <p>
+              Located near the scenic Western Ghats, the residency provides
+              convenient access to Mookambika Temple, Souparnika River, forest
+              trails, and beautiful hill viewpoints, making it an ideal base for
+              exploring Kollur.
+            </p>
+            <!-- <p>LAXMI PALACE – Residency is planned as a comfortable stop for families, pilgrims, and visitors who want a
+            clean room and a restful night near Kollur Mookambika Temple.</p>
+          <p>Rooms are arranged for short stays, with AC and Non-AC choices, attached baths, and the simple comforts
+            that make a travel day easier. The mood is warm wood, soft gold, and unhurried hospitality.</p>
+          <p>Kollur sits among the Western Ghats, with the temple, the Souparnika river, forest trails, and hill
+            viewpoints close enough for a day’s outing. Use this site to look through the rooms and send an enquiry.</p> -->
+            <a class="btn btn-dark" href="about.html">Read More</a>
+          </div>
+          <div class="about-collage reveal reveal-delay-2">
+            <img
+              class="about-main"
+              src="assets/images/general/about-primary.jpg"
+              alt="Sunlit hotel exterior with a swimming pool"
+            />
+            <img
+              class="about-float"
+              src="assets/images/general/about-secondary.jpg"
+              alt="Evening view of a boutique hotel facade"
+            />
+            <p class="about-badge"><strong>Kollur</strong> Near the temple</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="promo"
+        style="
+          background-image: url(&quot;assets/images/general/banner.jpg&quot;);
+        "
+      >
+        <div class="container">
+          <p class="eyebrow" style="color: #f4d78a">Stay with us</p>
+          <h2>Your Comfortable Stay Begins Here</h2>
+          <p
+            class="lede"
+            style="
+              color: rgba(251, 246, 236, 0.88);
+              max-width: 560px;
+              margin: 0 auto 22px;
+            "
+          >
+            Choose a room, check the sample calendar, and tell us the dates you
+            have in mind. We will treat every note as an enquiry, not a
+            confirmed booking.
+          </p>
+          <a class="btn btn-gold" href="#availability">Book Your Stay</a>
+        </div>
+      </section>
+
+      <section class="section" id="rooms-preview">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Rooms</p>
+            <h2 class="section-title">Room Gallery Preview</h2>
+            <p class="lede">
+              Four stays, from an easy Non-AC double to a quieter suite. Rates
+              shown elsewhere are sample prices for this demonstration.
+            </p>
+          </div>
+          <div class="room-preview">
+            <a class="preview-card" href="rooms.html#double">
+              <img
+                src="assets/images/rooms/double.jpg"
+                alt="Double room with a large bed and city-facing window"
+              />
+              <span>Double Room<em>View room</em></span>
+            </a>
+            <a class="preview-card" href="rooms.html#deluxe">
+              <img
+                src="assets/images/rooms/deluxe.jpg"
+                alt="Deluxe room with a neatly made bed and warm lamps"
+              />
+              <span>Deluxe Room<em>View room</em></span>
+            </a>
+            <a class="preview-card" href="rooms.html#superior">
+              <img
+                src="assets/images/rooms/superior.jpg"
+                alt="Superior room with layered bedding and soft light"
+              />
+              <span>Superior Room<em>View room</em></span>
+            </a>
+            <a class="preview-card" href="rooms.html#suite">
+              <img
+                src="assets/images/rooms/suite.jpg"
+                alt="Suite bedroom dressed in white linen"
+              />
+              <span>Suite Room<em>View room</em></span>
+            </a>
+          </div>
+          <div class="section-actions">
+            <a class="btn btn-outline" href="rooms.html">View All Rooms</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section facilities" id="facilities">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">For your stay</p>
+            <h2 class="section-title">Main Facilities</h2>
+          </div>
+          <div class="facility-grid">
+            <article class="facility">
+              <div class="facility-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"
+                  />
+                  <path d="M7 14h.01" />
+                  <path d="M17 14h.01" />
+                  <rect width="18" height="8" x="3" y="10" rx="2" />
+                  <path d="M5 18v2" />
+                  <path d="M19 18v2" />
+                </svg>
+              </div>
+              <h3>Private Parking</h3>
+              <p>Convenient and secure parking facilities for guests.</p>
+            </article>
+            <article class="facility">
+              <div class="facility-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 20h.01" />
+                  <path d="M2 8.82a15 15 0 0 1 20 0" />
+                  <path d="M5 12.859a10 10 0 0 1 14 0" />
+                  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+                </svg>
+              </div>
+              <h3>High-Speed Wi-Fi</h3>
+              <p>Stay connected with reliable internet access.</p>
+            </article>
+            <article class="facility">
+              <div class="facility-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 5a2 2 0 0 0-2 2v11" />
+                  <path
+                    d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"
+                  />
+                  <path d="M7 13h10" />
+                  <path d="M7 9h10" />
+                  <path d="M9 5a2 2 0 0 0-2 2v11" />
+                </svg>
+              </div>
+              <h3>Swimming Pool</h3>
+              <p>Enjoy a refreshing and relaxing experience.</p>
+            </article>
+            <!-- <article class="facility">
+            <div class="facility-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7"/></svg></div>
+            <h3>24-Hour Restaurant</h3>
+            <p>Convenient dining facilities for guests.</p>
+          </article> -->
+            <article class="facility">
+              <div class="facility-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m10 20-1.25-2.5L6 18" />
+                  <path d="M10 4 8.75 6.5 6 6" />
+                  <path d="m14 20 1.25-2.5L18 18" />
+                  <path d="m14 4 1.25 2.5L18 6" />
+                  <path d="m17 21-3-6h-4" />
+                  <path d="m17 3-3 6 1.5 3" />
+                  <path d="M2 12h6.5L10 9" />
+                  <path d="m20 10-1.5 2 1.5 2" />
+                  <path d="M22 12h-6.5L14 15" />
+                  <path d="m4 10 1.5 2L4 14" />
+                  <path d="m7 21 3-6-1.5-3" />
+                  <path d="m7 3 3 6h4" />
+                </svg>
+              </div>
+              <h3>Air-Conditioned Rooms</h3>
+              <p>Comfortable rooms with air-conditioning options.</p>
+            </article>
+            <article class="facility">
+              <div class="facility-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"
+                  />
+                  <path d="M20 16a8 8 0 1 0-16 0" />
+                  <path d="M12 4v4" />
+                  <path d="M10 4h4" />
+                </svg>
+              </div>
+              <h3>24-Hour Reception</h3>
+              <p>Assistance and support whenever you need it.</p>
+            </article>
+          </div>
+        </div>
+        <div class="facility-marquee" aria-hidden="true">
+          <div class="facility-marquee-track">
+            <span class="facility-marquee-group"
+              >COMFORT<span class="fm-dot">•</span>CONVENIENCE<span
+                class="fm-dot"
+                >•</span
+              >HOSPITALITY<span class="fm-dot">•</span>KOLLUR<span
+                class="fm-dot"
+                >•</span
+              >COMFORT<span class="fm-dot">•</span>CONVENIENCE<span
+                class="fm-dot"
+                >•</span
+              >HOSPITALITY<span class="fm-dot">•</span>KOLLUR<span
+                class="fm-dot"
+                >•</span
+              ></span
+            >
+            <span class="facility-marquee-group"
+              >COMFORT<span class="fm-dot">•</span>CONVENIENCE<span
+                class="fm-dot"
+                >•</span
+              >HOSPITALITY<span class="fm-dot">•</span>KOLLUR<span
+                class="fm-dot"
+                >•</span
+              >COMFORT<span class="fm-dot">•</span>CONVENIENCE<span
+                class="fm-dot"
+                >•</span
+              >HOSPITALITY<span class="fm-dot">•</span>KOLLUR<span
+                class="fm-dot"
+                >•</span
+              ></span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="amenities">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Around Kollur</p>
+            <h2 class="section-title">Local Amenities</h2>
+            <!-- <p class="lede">A few conveniences guests usually look for. Descriptions are general and can be updated with
+            confirmed local details.</p> -->
+          </div>
+          <article class="amenity-row">
+            <div class="amenity-copy">
+              <p class="eyebrow">Shopping</p>
+              <h3>Shops for the journey home</h3>
+              <p>
+                Kollur’s temple street has small shops for prasadam, pooja
+                items, and simple souvenirs. It is an easy walk or a short ride
+                from the residency area when you want something to take back.
+              </p>
+              <p class="note">
+                Illustrative photograph. Not a picture of a specific Kollur
+                shop.
+              </p>
+            </div>
+            <div class="amenity-media">
+              <img
+                src="assets/images/general/am1.jpg"
+                alt="Warmly lit shop interior with wooden shelves"
+                loading="lazy"
+              />
+            </div>
+          </article>
+          <article class="amenity-row is-flip">
+            <div class="amenity-copy">
+              <p class="eyebrow">Dining</p>
+              <h3>Meals when the day runs long</h3>
+              <p>
+                Temple towns gather simple vegetarian kitchens, coffee stops,
+                and family restaurants around the main road. Ask at reception
+                for whatever is open during your stay.
+              </p>
+              <p class="note">Illustrative dining photograph.</p>
+            </div>
+            <div class="amenity-media">
+              <img
+                src="assets/images/general/amenity-dine.jpg"
+                alt="Set dining table in a restaurant"
+                loading="lazy"
+              />
+            </div>
+          </article>
+          <article class="amenity-row">
+            <div class="amenity-copy">
+              <p class="eyebrow">Travel</p>
+              <h3>Roads, rides, and temple timings</h3>
+              <p>
+                Kollur is reached by road through the Ghats, with buses and
+                hired cars the usual choices. Reception can help you note return
+                timings, though this page does not book transport.
+              </p>
+              <p class="note">Illustrative travel photograph.</p>
+            </div>
+            <div class="amenity-media">
+              <img
+                src="assets/images/general/amenity-travel.jpg"
+                alt="Open road through green hills"
+                loading="lazy"
+              />
+            </div>
+          </article>
+          <article class="amenity-row is-flip">
+            <div class="amenity-copy">
+              <p class="eyebrow">Essentials</p>
+              <h3>Everyday services nearby</h3>
+              <p>
+                Pharmacies, fuel, and small provisions sit along the town roads
+                that serve the temple. For anything urgent, call the sample
+                number on this website and treat it as a demonstration contact.
+              </p>
+            </div>
+            <div class="amenity-media">
+              <img
+                src="assets/images/general/amenity-service.jpg"
+                alt="City buildings suggesting nearby services"
+                loading="lazy"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-head t-head">
+            <p class="eyebrow">Guest notes</p>
+            <h2 class="section-title">What Our Guests Say</h2>
+            <p class="lede">
+              These notes are fictional samples written for the website. They
+              are not reviews from real stays.
+            </p>
+          </div>
+          <div class="t-slider" data-t-slider>
+            <span class="t-mark" aria-hidden="true"
+              ><i class="fa-solid fa-quote-left"></i
+            ></span>
+            <div class="t-stage" aria-live="polite">
+              <article
+                class="testimonial is-active"
+                id="tq-1"
+                role="tabpanel"
+                aria-label="Ananya Rao, Bengaluru"
+              >
+                <div class="stars" aria-label="5 stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <blockquote>
+                  “The room was quiet after a long temple day, and the bed was
+                  the kind you do not want to leave.”
+                </blockquote>
+              </article>
+              <article
+                class="testimonial"
+                id="tq-2"
+                role="tabpanel"
+                aria-label="Rahul Menon, Kochi"
+              >
+                <div class="stars" aria-label="5 stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <blockquote>
+                  “Clean, simple, and close enough to Kollur that the morning
+                  visit felt unhurried.”
+                </blockquote>
+              </article>
+              <article
+                class="testimonial"
+                id="tq-3"
+                role="tabpanel"
+                aria-label="Meera Iyer, Mysuru"
+              >
+                <div class="stars" aria-label="4 stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-regular fa-star"></i>
+                </div>
+                <blockquote>
+                  “We liked having a Non-AC room for the family and hot water
+                  ready when we came back from the river.”
+                </blockquote>
+              </article>
+              <article
+                class="testimonial"
+                id="tq-4"
+                role="tabpanel"
+                aria-label="Karthik Shenoy, Mangaluru"
+              >
+                <div class="stars" aria-label="5 stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <blockquote>
+                  “Reception pointed us toward Kudajadri without rushing us. It
+                  felt like a stay, not a stopover.”
+                </blockquote>
+              </article>
+            </div>
+            <div
+              class="t-people"
+              role="tablist"
+              aria-label="Choose a guest note"
+            >
+              <button
+                class="t-person is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="tq-1"
+                aria-label="Show testimonial 1, Ananya Rao"
+              >
+                <img src="assets/images/general/tt1.webp" alt="" />
+                <span class="t-person-text"
+                  ><strong>Name1</strong><small>Bengaluru</small></span
+                >
+              </button>
+              <button
+                class="t-person"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="tq-2"
+                tabindex="-1"
+                aria-label="Show testimonial 2, Rahul Menon"
+              >
+                <img src="assets/images/general/tt2.jpg" alt="" />
+                <span class="t-person-text"
+                  ><strong>Name2</strong><small>Kochi</small></span
+                >
+              </button>
+              <button
+                class="t-person"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="tq-3"
+                tabindex="-1"
+                aria-label="Show testimonial 3, Meera Iyer"
+              >
+                <img src="assets/images/general/tt3.webp" alt="" />
+                <span class="t-person-text"
+                  ><strong>Name3</strong><small>Mysuru</small></span
+                >
+              </button>
+              <button
+                class="t-person"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="tq-4"
+                tabindex="-1"
+                aria-label="Show testimonial 4, Karthik Shenoy"
+              >
+                <img src="assets/images/general/tt4.webp" alt="" />
+                <span class="t-person-text"
+                  ><strong>Name4</strong><small>Mangaluru</small></span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="attractions">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Around the town</p>
+            <h2 class="section-title">Explore Nearby Attractions</h2>
+            <p class="lede">
+              Places people often visit from Kollur. The photographs are
+              illustrative stock images, not pictures taken at each site.
+            </p>
+          </div>
+          <div class="attraction-grid">
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/kollur.jpg"
+                alt="South Indian temple tower against a sunset sky"
+                loading="lazy"
+              />
+              <div>
+                <h3>Kollur Mookambika Temple</h3>
+                <p>
+                  The renowned temple of Goddess Mookambika, the reason most
+                  travellers come to this part of the Western Ghats.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/Souparnika.jpg"
+                alt="Rocky forest stream flowing between boulders"
+                loading="lazy"
+              />
+              <div>
+                <h3>Souparnika River Basin</h3>
+                <p>
+                  The river that runs beside the temple town, with ghats and a
+                  quieter pace in the evening.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/garuda.avif"
+                alt="Person standing inside a sunlit cave"
+                loading="lazy"
+              />
+              <div>
+                <h3>Garuda Guhe</h3>
+                <p>
+                  A cave shrine remembered in local legend, set among the hills
+                  around Kollur.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/Koda.jpg"
+                alt="Green mountain ridges under a bright sky"
+                loading="lazy"
+              />
+              <div>
+                <h3>Kudajadri</h3>
+                <p>
+                  A forested peak reached by trek or jeep, with wide views
+                  across the Ghats on a clear day.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/sarvajna.jpg"
+                alt="Hilltop shrine with prayer flags and snow peaks beyond"
+                loading="lazy"
+              />
+              <div>
+                <h3>Sarvanja Peedam</h3>
+                <p>
+                  A sacred spot in the temple tradition, visited by pilgrims who
+                  explore the hills above Kollur.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/baison.jpg"
+                alt="Tall forest trees along a quiet path"
+                loading="lazy"
+              />
+              <div>
+                <h3>Mookambika Wildlife Sanctuary</h3>
+                <p>
+                  Evergreen forest around the temple town, part of the rich
+                  wildlife landscape of the Ghats.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+            <article class="attraction-card">
+              <img
+                src="assets/images/attractions/belkal.jpg"
+                alt="Tall waterfall dropping through a green gorge"
+                loading="lazy"
+              />
+              <div>
+                <h3>Belkal Theertha Falls, Mudoor</h3>
+                <p>
+                  A seasonal waterfall in the Mudoor area, a favourite outing
+                  beyond the temple.
+                </p>
+                <a class="gold" href="gallery.html"></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section plan" id="plan-stay">
+        <div class="container plan-grid">
+          <div class="plan-copy">
+            <p class="eyebrow">Reservations</p>
+            <h2 class="section-title">Plan Your Stay With Us</h2>
+            <p>
+              Tell us the room and the nights you prefer. The calendar uses
+              sample availability so you can try the search. A real stay is
+              confirmed only after the residency replies.
+            </p>
+            <ul class="plan-points">
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <!-- <p>Info and Booking</p> -->
+                  <a class="phone-line" href="tel:+918200000000"
+                    >+91 82000 00000</a
+                  >
+                </div>
+              </li>
+              <!-- <li><i class="fa-solid fa-mug-hot"></i><span>Warm welcome, clear rooms, and help with temple-day
+                timings.</span></li>
+            <li><i class="fa-solid fa-moon"></i><span>Short stays by the night, with AC and Non-AC rooms to choose
+                from.</span></li> -->
+            </ul>
+            <a class="btn btn-outline" href="contact.html"
+              >Contact the residency</a
+            >
+          </div>
+          <form class="avail-form" data-avail>
+            <div class="avail-grid">
+              <div class="field">
+                <label for="roomTogglePlan">Room Type</label>
+                <button
+                  id="roomTogglePlan"
+                  class="field-control is-empty"
+                  type="button"
+                  data-room-toggle
+                  aria-expanded="false"
+                  aria-haspopup="listbox"
+                >
+                  <span data-room-label>Select room type</span>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div
+                  class="dropdown-menu"
+                  data-room-menu
+                  hidden
+                  role="listbox"
+                ></div>
+              </div>
+              <div class="field">
+                <label for="checkinTogglePlan">Check-In Date</label>
+                <button
+                  id="checkinTogglePlan"
+                  class="field-control is-empty"
+                  type="button"
+                  data-checkin-toggle
+                  aria-expanded="false"
+                >
+                  <span data-checkin-label>Select date</span>
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                </button>
+                <div class="calendar" data-calendar="checkin" hidden></div>
+              </div>
+              <div class="field field-checkout">
+                <label for="checkoutTogglePlan">Check-Out Date</label>
+                <button
+                  id="checkoutTogglePlan"
+                  class="field-control is-empty"
+                  type="button"
+                  data-checkout-toggle
+                  aria-expanded="false"
+                >
+                  <span data-checkout-label>Select date</span>
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                </button>
+                <div class="calendar" data-calendar="checkout" hidden></div>
+              </div>
+              <button class="btn btn-gold avail-search" type="submit">
+                Search
+              </button>
+            </div>
+            <p class="form-alert" data-alert role="alert"></p>
+            <div class="avail-result" data-result></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo4.png" alt="" />
+            <div>
+              <h2 class="brand-name">LAXMI PALACE</h2>
+              <span class="brand-sub">RESIDENCY</span>
+            </div>
+          </div>
+          <p>
+            Comfortable short stays for travellers visiting Kollur Mookambika
+            Temple.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h3>Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#amenities">Local Amenities</a></li>
+            <li><a href="index.html#attractions">Nearby Attractions</a></li>
+            <li><a href="index.html#facilities">Main Facilities</a></li>
+            <li><a href="rooms.html">Room Categories</a></li>
+            <li><a href="about.html#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span
+                >Near Kollur Mookambika Temple, Kollur, Udupi District,
+                Karnataka 576220. Sample address.</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><a href="mailto:hello@laxmipalace.example"
+                >hello@laxmipalace.example</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+918200000000">+91 82000 00000</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © 2026 LAXMI PALACE – Residency | Designed By: Astraz Software
+          Solutions.
+        </p>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </nav>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="js/availability.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

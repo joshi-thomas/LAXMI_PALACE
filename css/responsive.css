@@ -1,0 +1,440 @@
+/* Layout adjustments. Desktop composition stays intact above these widths. */
+
+@media (max-width: 1100px) {
+  .room-preview { grid-template-columns: repeat(2, 1fr); }
+  .attraction-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 980px) {
+  .nav-toggle { display: block; }
+  .header-book { min-height: 42px; padding: 0 14px; }
+
+  .site-nav {
+    position: fixed;
+    inset: var(--header-h) 0 0 0;
+    margin: 0;
+    background: rgba(26, 12, 6, 0.98);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px 8px 28px;
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+    overflow: auto;
+  }
+
+  .site-header.is-open .site-nav { transform: none; }
+
+  .site-nav ul { flex-direction: column; align-items: stretch; gap: 4px; }
+  .site-nav a { width: 100%; justify-content: center; padding: 14px 18px; font-size: 1.05rem; border-radius: 12px; }
+
+  .about-grid,
+  .story-grid,
+  .plan-grid,
+  .contact-grid,
+  .amenity-row,
+  .room-block {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .amenity-row.is-flip .amenity-copy { order: 0; }
+
+  .room-detail {
+    margin: -48px 16px 0;
+  }
+
+  .room-media img { height: 320px; }
+
+  .avail-grid,
+  #availability .avail-grid { grid-template-columns: 1fr 1fr; }
+  .avail-search { grid-column: 1 / -1; }
+
+  .facility-grid { grid-template-columns: 1fr 1fr; grid-auto-flow: row; }
+  .facility { padding: 28px 22px; }
+  .facility + .facility { border-left: 0; }
+  .facility:nth-child(2n) { border-left: 1px solid rgba(74, 33, 11, 0.1); }
+  .facility:nth-child(n + 3) { border-top: 1px solid rgba(74, 33, 11, 0.1); }
+  .facility:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .gallery-bento { column-count: 2; }
+}
+
+@media (max-width: 720px) {
+  .section { padding: 68px 0; }
+  .container, .header-bar, .hero-inner, .narrow { width: calc(100% - 32px); }
+
+  .hero { min-height: 100svh; }
+  .hero h1 { font-size: 2.5rem; }
+  .hero-copy { font-size: 0.98rem; }
+
+  .avail-grid,
+  .plan .avail-grid,
+  #availability .avail-grid { grid-template-columns: 1fr; }
+  #availability { padding: 18px 16px; }
+  .field-checkout .calendar { left: 0; right: auto; }
+
+  .calendar.is-open {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    top: auto;
+    bottom: 12px;
+    width: auto;
+    z-index: 2500;
+    max-height: min(78vh, 520px);
+    overflow: auto;
+  }
+
+  .about-collage { padding: 0 0 36px; }
+  .about-float { width: 52%; left: 12px; border-width: 5px; }
+  .about-badge { right: 8px; top: 12px; }
+
+  .amenity-media img { height: 240px; }
+  .room-features { grid-template-columns: 1fr; }
+  .attraction-grid,
+  .facility-grid,
+  .room-preview,
+  .footer-grid { grid-template-columns: 1fr; }
+
+  .facility { padding: 24px 8px; }
+  .facility:nth-child(2n) { border-left: 0; }
+  .facility + .facility { border-top: 1px solid rgba(74, 33, 11, 0.1); }
+
+  .gallery-bento { column-count: 1; }
+  .gallery-card .cap { opacity: 1; }
+
+  .preview-card { min-height: 0; }
+  .page-hero { min-height: 260px; }
+  .map-wrap { height: 320px; }
+
+  .contact-form,
+  .contact-panel { padding: 26px 18px; border-radius: 18px; }
+  .contact-card { column-gap: 12px; padding: 10px 14px; }
+  .contact-card i { width: 26px; height: 24px; font-size: 1.25rem; }
+  .contact-card p { font-size: 0.95rem; }
+
+  .lightbox { padding: 72px 16px 24px; }
+  .lb-prev { left: 8px; }
+  .lb-next { right: 8px; }
+
+  .brand-name { font-size: 0.92rem; letter-spacing: 0.12em; }
+  .brand-sub { letter-spacing: 0.28em; font-size: 0.56rem; }
+  .brand img { width: 52px; height: 52px; }
+
+  .footer-bottom { flex-direction: column; }
+
+  .t-slider { margin-left: 0; grid-template-columns: minmax(0, 1fr); }
+  .t-mark { text-align: left; padding-top: 0; margin-bottom: 10px; font-size: 1.8rem; }
+  .t-stage,
+  .t-people { grid-column: 1; }
+  .t-people {
+    --t-img: 38px;
+    --t-pad: 4px;
+    --t-gap: 8px;
+    --t-text-start: 10px;
+    --t-text-end: 16px;
+    margin-top: 24px;
+  }
+  .t-person-text strong { font-size: 0.88rem; }
+}
+
+@media (hover: none) {
+  .gallery-card .cap { opacity: 1; }
+}
+
+@media (max-width: 380px) {
+  .brand-text { max-width: 140px; }
+  .hero h1 { font-size: 2.15rem; }
+  .section-title { font-size: 2rem; }
+  .room-detail { padding: 22px 18px; }
+  .room-detail h2 { font-size: 2rem; }
+  .contact-card p { grid-column: 1 / -1; }
+}
+
+/* Home header only, and only before it scrolls. About 90% of the default type and spacing. */
+@media (max-width: 1099px) {
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-bar { gap: 22px; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand { gap: 10px; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-name { font-size: 1.04rem; letter-spacing: 0.15em; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-sub { margin-top: 2px; font-size: 0.56rem; letter-spacing: 0.34em; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book { margin-left: 4px; padding: 0 18px; font-size: 0.72rem; letter-spacing: 0.13em; }
+}
+
+@media (max-width: 1099px) and (min-width: 980px) {
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .site-nav { gap: 6px; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .site-nav ul { gap: 2px; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .site-nav a { gap: 6px; padding: 7px 8px; font-size: 0.72rem; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .site-nav a i { font-size: 1.08rem; }
+}
+
+@media (max-width: 980px) {
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book { min-height: 40px; padding: 0 12px; }
+}
+
+@media (max-width: 720px) {
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-name { font-size: 0.84rem; letter-spacing: 0.1em; }
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-sub { font-size: 0.5rem; letter-spacing: 0.24em; }
+}
+
+/* Below 500px the open menu holds the close button above the first link. */
+@media (max-width: 499px) {
+  .site-header.is-open .header-book { margin-left: auto; }
+  .site-nav .nav-toggle { display: block; margin: 0 auto 12px; }
+  .site-header.is-open .site-nav a { font-size: 0.9rem; }
+}
+
+/* Below 400px, leave only a small space between the menu button and Book Now.
+   The negative margin cancels the header gap without changing the gap beside the logo. */
+@media (max-width: 399.98px) {
+  .header-book {
+    margin-left: calc(4px - 28px);
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book {
+    margin-left: calc(4px - 22px);
+  }
+
+  .site-header.is-open .header-book {
+    margin-left: auto;
+  }
+}
+
+/* Labels still wrap from 370px up to about 430px, so the header scales through that range too. */
+@media (max-width: 449.98px) {
+  .header-bar {
+    gap: 18px;
+  }
+
+  .brand {
+    gap: 4px;
+  }
+
+  .brand img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .brand-text {
+    max-width: none;
+  }
+
+  .brand-name,
+  .brand-sub,
+  .header-book {
+    white-space: nowrap;
+  }
+
+  .brand-name {
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+  }
+
+  .brand-sub {
+    font-size: 0.5rem;
+    letter-spacing: 0.22em;
+  }
+
+  .header-book {
+    min-height: 38px;
+    padding: 0 10px;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
+
+  .nav-toggle {
+    width: 42px;
+  }
+
+  .nav-toggle span {
+    left: 11px;
+    right: 11px;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-bar {
+    gap: 18px;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand {
+    gap: 6px;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-name {
+    font-size: 0.76rem;
+    letter-spacing: 0.07em;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-sub {
+    font-size: 0.46rem;
+    letter-spacing: 0.18em;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 0.66rem;
+    letter-spacing: 0.09em;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .header-book {
+    margin-left: calc(4px - 18px);
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book {
+    margin-left: calc(4px - 18px);
+  }
+
+  .site-header.is-open .header-book {
+    margin-left: auto;
+  }
+}
+
+/* Below 370px, scale the header bar so its labels stay on one line down to 320px. */
+@media (max-width: 369.98px) {
+  .header-bar {
+    gap: 16px;
+  }
+
+  .brand {
+    gap: 4px;
+  }
+
+  .brand img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand-text {
+    max-width: none;
+  }
+
+  .brand-name,
+  .brand-sub,
+  .header-book,
+  .site-nav a {
+    white-space: nowrap;
+  }
+
+  .brand-name {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+  }
+
+  .brand-sub {
+    font-size: 0.48rem;
+    letter-spacing: 0.2em;
+  }
+
+  .header-book {
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+    margin-left: calc(4px - 16px);
+  }
+
+  .nav-toggle {
+    width: 40px;
+  }
+
+  .nav-toggle span {
+    left: 10px;
+    right: 10px;
+  }
+
+  .site-nav a {
+    gap: 6px;
+    padding: 12px 14px;
+    font-size: 0.82rem;
+  }
+
+  .site-nav a i {
+    font-size: 1.05rem;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-bar {
+    gap: 14px;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand {
+    gap: 6px;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-name {
+    font-size: 0.72rem;
+    letter-spacing: 0.07em;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .brand-sub {
+    font-size: 0.44rem;
+    letter-spacing: 0.18em;
+  }
+
+  .site-header[data-header="overlay"]:not(.is-scrolled):not(.is-open) .header-book {
+    min-height: 34px;
+    padding: 0 9px;
+    font-size: 0.62rem;
+    letter-spacing: 0.09em;
+    margin-left: calc(4px - 14px);
+  }
+
+  .site-header.is-open .header-book {
+    margin-left: auto;
+  }
+
+  .site-header.is-open .site-nav a {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .wa-widget {
+    left: max(12px, env(safe-area-inset-left));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
+  }
+
+  .wa-launch {
+    width: 54px;
+    height: 54px;
+  }
+
+  .wa-chat {
+    width: min(340px, calc(100vw - 24px));
+    max-height: min(520px, calc(100vh - var(--header-h) - 86px));
+    max-height: min(520px, calc(100dvh - var(--header-h) - 86px));
+    border-radius: 18px;
+  }
+
+  .wa-chat-head {
+    padding: 12px;
+  }
+
+  .wa-chat-head img {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-width: 420px) {
+  .wa-chat {
+    width: calc(100vw - 24px);
+  }
+
+  .wa-bubble {
+    max-width: 94%;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-height: 560px) {
+  .wa-chat-body {
+    padding-top: 10px;
+  }
+
+  .wa-chips {
+    margin-top: 8px;
+  }
+}

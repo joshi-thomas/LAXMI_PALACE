@@ -1,0 +1,83 @@
+/* Motion for LAXMI PALACE. Kept slow and quiet so the site feels composed. */
+
+@keyframes kenburns {
+  from { transform: scale(1.06); }
+  to { transform: scale(1.16); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes softPulse {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  animation: none;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-delay-1 { transition-delay: 0.12s; }
+.reveal-delay-2 { transition-delay: 0.24s; }
+.reveal-delay-3 { transition-delay: 0.36s; }
+
+.hero-slide.is-active {
+  animation: kenburns 9s ease forwards;
+}
+
+.avail-result.is-visible .avail-result-card {
+  animation: riseIn 0.45s ease;
+}
+
+.dropdown-menu,
+.calendar,
+.gallery-card:not([hidden]) {
+  animation: fadeIn 0.18s ease;
+}
+
+.lightbox.is-open figure {
+  animation: fadeUp 0.35s ease;
+}
+
+.facility-icon {
+  transition: transform 0.35s ease, color 0.35s ease;
+}
+
+.facility:hover .facility-icon,
+.facility:focus-within .facility-icon {
+  transform: translateY(-6px);
+  color: var(--wood);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Booking | LAXMI PALACE Residency</title>
+    <meta
+      name="description"
+      content="Book rooms online at LAXMI PALACE – Residency near Kollur Mookambika Temple. Choose room types, guests, and add as many rooms as your group needs."
+    />
+    <link rel="icon" href="assets/images/logo4.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="booking">
+    <header class="site-header is-solid" id="siteHeader">
+      <div class="header-bar">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/images/logo4.png"
+            alt="LAXMI PALACE gold crown logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">LAXMI PALACE</span>
+            <span class="brand-sub">RESIDENCY</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <ul>
+            <li>
+              <a href="index.html"><span>Home</span></a>
+            </li>
+            <li>
+              <a href="rooms.html"><span>Rooms &amp; Suites</span></a>
+            </li>
+            <li>
+              <a href="about.html"><span>About Us</span></a>
+            </li>
+            <li>
+              <a href="gallery.html"><span>Gallery</span></a>
+            </li>
+            <li>
+              <a href="contact.html"><span>Contact Us</span></a>
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-gold header-book" href="online-booking.html"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <header
+        class="page-hero"
+        style="
+          background-image: url(&quot;assets/images/gallery/room-2.jpg&quot;);
+        "
+      >
+        <div class="container">
+          <h1>Online Booking</h1>
+          <p class="breadcrumb">
+            <a href="index.html">Home</a> / Online Booking
+          </p>
+        </div>
+      </header>
+
+      <section class="section booking-section" id="booking">
+        <div class="booking-wrap">
+          <div class="section-head center">
+            <p class="eyebrow">Reserve your stay</p>
+            <h2 class="section-title">Book your rooms online</h2>
+            <p class="lede">
+              Choose a room type and the number of guests for each room. Add as
+              many rooms as your group needs, then share your details to
+              continue to payment.
+            </p>
+          </div>
+
+          <form class="booking-rooms" data-booking-rooms novalidate>
+            <div class="booking-room-list" data-room-list></div>
+          </form>
+
+          <p class="booking-status" aria-live="polite" data-booking-status></p>
+
+          <form
+            class="booking-guest"
+            id="guestDetails"
+            data-booking-guest
+            novalidate
+            hidden
+            aria-labelledby="guestTitle"
+          >
+            <h3 class="booking-guest-title" id="guestTitle" tabindex="-1">
+              Guest details
+            </h3>
+            <p class="note">
+              Tell us who is staying so the residency can confirm your booking.
+            </p>
+
+            <div class="booking-summary">
+              <p class="booking-summary-label">Your rooms</p>
+              <ul data-summary></ul>
+              <p class="booking-total">
+                <span>Sample total per night</span>
+                <strong data-total></strong>
+              </p>
+            </div>
+
+            <div class="booking-guest-grid">
+              <div class="is-wide">
+                <label class="booking-label" for="guestName">Full name</label>
+                <input
+                  id="guestName"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                />
+                <p class="field-error" data-error-for="guestName"></p>
+              </div>
+              <div>
+                <label class="booking-label" for="guestEmail"
+                  >Email address</label
+                >
+                <input
+                  id="guestEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+                <p class="field-error" data-error-for="guestEmail"></p>
+              </div>
+              <div>
+                <label class="booking-label" for="guestPhone"
+                  >Phone number</label
+                >
+                <input
+                  id="guestPhone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                />
+                <p class="field-error" data-error-for="guestPhone"></p>
+              </div>
+            </div>
+
+            <button class="btn btn-gold booking-pay" type="submit">
+              <i class="fa-solid fa-lock" aria-hidden="true"></i>Proceed to
+              Payment
+            </button>
+            <p class="form-success" role="status" tabindex="-1"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <template id="bookingRoomTemplate">
+      <div class="booking-room" role="group" data-room>
+        <div class="booking-room-head">
+          <h3 class="booking-room-title" data-room-title>Room 1</h3>
+          <button class="booking-remove" type="button" data-remove hidden>
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i
+            ><span>Remove</span>
+          </button>
+        </div>
+
+        <div class="booking-dates">
+          <div class="booking-date" data-date-field="checkin">
+            <label class="booking-label" data-label-for="checkin"
+              >Check-in date</label
+            >
+            <button
+              class="field-control booking-date-control is-empty"
+              type="button"
+              data-field="checkin"
+              data-date-toggle="checkin"
+              aria-expanded="false"
+            >
+              <span data-date-label>Select date</span>
+              <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+            </button>
+            <div class="calendar" data-calendar hidden></div>
+            <p class="field-error" data-error="checkin"></p>
+          </div>
+          <div class="booking-date field-checkout" data-date-field="checkout">
+            <label class="booking-label" data-label-for="checkout"
+              >Check-out date</label
+            >
+            <button
+              class="field-control booking-date-control is-empty"
+              type="button"
+              data-field="checkout"
+              data-date-toggle="checkout"
+              aria-expanded="false"
+            >
+              <span data-date-label>Select date</span>
+              <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+            </button>
+            <div class="calendar" data-calendar hidden></div>
+            <p class="field-error" data-error="checkout"></p>
+          </div>
+        </div>
+
+        <div class="booking-field">
+          <label class="booking-label" data-label-for="type">Room type</label>
+          <div class="booking-select-wrap">
+            <select data-field="type" required>
+              <option value="">Select room type</option>
+              <option value="double" data-price="1500" data-stock="6">
+                Double Room · Non-AC · ₹1,500 / night
+              </option>
+              <option value="deluxe" data-price="2400" data-stock="4">
+                Deluxe Room · AC · ₹2,400 / night
+              </option>
+              <option value="superior" data-price="3200" data-stock="3">
+                Superior Room · AC · ₹3,200 / night
+              </option>
+              <option value="suite" data-price="4800" data-stock="2">
+                Suite Room · AC · ₹4,800 / night
+              </option>
+              <option value="family" data-price="3600" data-stock="2">
+                Family Room · AC · ₹3,600 / night
+              </option>
+            </select>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </div>
+          <p class="field-error" data-error="type"></p>
+        </div>
+
+        <div
+          class="booking-counter booking-quantity"
+          data-counter="rooms"
+          data-label="rooms of this type"
+        >
+          <label class="booking-label" data-label-for="rooms"
+            >Number of rooms <small data-stock-hint>Up to 6</small></label
+          >
+          <div class="stepper">
+            <button class="stepper-btn" type="button" data-step="-1">
+              <i class="fa-solid fa-minus" aria-hidden="true"></i>
+            </button>
+            <input
+              data-field="rooms"
+              type="number"
+              inputmode="numeric"
+              value="1"
+              min="1"
+              max="6"
+            />
+            <button class="stepper-btn" type="button" data-step="1">
+              <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="booking-guests">
+          <div class="booking-counter" data-counter="adults">
+            <label class="booking-label" data-label-for="adults"
+              >Adults <small>Age 13+</small></label
+            >
+            <div class="stepper">
+              <button class="stepper-btn" type="button" data-step="-1">
+                <i class="fa-solid fa-minus" aria-hidden="true"></i>
+              </button>
+              <input
+                data-field="adults"
+                type="number"
+                inputmode="numeric"
+                value="1"
+                min="1"
+                max="4"
+              />
+              <button class="stepper-btn" type="button" data-step="1">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          <div class="booking-counter" data-counter="children">
+            <label class="booking-label" data-label-for="children"
+              >Children <small>Age 0–12</small></label
+            >
+            <div class="stepper">
+              <button class="stepper-btn" type="button" data-step="-1">
+                <i class="fa-solid fa-minus" aria-hidden="true"></i>
+              </button>
+              <input
+                data-field="children"
+                type="number"
+                inputmode="numeric"
+                value="0"
+                min="0"
+                max="3"
+              />
+              <button class="stepper-btn" type="button" data-step="1">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-actions">
+          <button class="btn btn-gold" type="submit">
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Book
+            Now
+          </button>
+          <button class="btn btn-outline" type="button" data-add-room>
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>Add Another Room
+          </button>
+        </div>
+      </div>
+    </template>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo4.png" alt="" />
+            <div>
+              <h2 class="brand-name">LAXMI PALACE</h2>
+              <span class="brand-sub">RESIDENCY</span>
+            </div>
+          </div>
+          <p>
+            Comfortable short stays for travellers visiting Kollur Mookambika
+            Temple.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div>
+          <h3>Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#amenities">Local Amenities</a></li>
+            <li><a href="index.html#attractions">Nearby Attractions</a></li>
+            <li><a href="index.html#facilities">Main Facilities</a></li>
+            <li><a href="rooms.html">Room Categories</a></li>
+            <li><a href="about.html#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span
+                >Near Kollur Mookambika Temple, Kollur, Udupi District,
+                Karnataka 576220. Sample address.</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><a href="mailto:hello@laxmipalace.example"
+                >hello@laxmipalace.example</a
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i
+              ><a href="tel:+918200000000">+91 82000 00000</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © 2026 LAXMI PALACE – Residency | Designed By: Astraz Software
+          Solutions.
+        </p>
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </nav>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="js/main.js" defer></script>
+    <script src="js/booking.js" defer></script>
+  </body>
+</html>
