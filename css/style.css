@@ -2215,6 +2215,10 @@ ul {
   margin-bottom: 12px;
 }
 
+.footer-brand .brand-name {
+  margin-bottom: 0;
+}
+
 .footer-brand img {
   width: 62px;
   height: 62px;
